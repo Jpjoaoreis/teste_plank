@@ -1,0 +1,15 @@
+services:
+  
+  py-launches:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./db:/app/db
+
+volumes:
+  db:
+networks:
+  entelligenceNetwork:

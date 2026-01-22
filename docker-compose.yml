@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  mr-launches:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mr-launches
+    working_dir: /app
+    ports:
+      - "3004:3004"
+      - "5173:5173"
+    environment:
+      - NODE_ENV=development
+      - DOCKER=true
+    networks:
+      - mr-launches-network
+
+networks:
+  mr-launches-network:
+    driver: bridge
+

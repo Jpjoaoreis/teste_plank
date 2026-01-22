@@ -1,0 +1,6 @@
+fastapi==0.68.0
+uvicorn==0.15.0
+sqlalchemy==1.4.23
+cryptography==43.0.3
+pytest>=7.0.0
+pytest-mock>=3.10.0
